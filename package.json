@@ -2,7 +2,7 @@
   "name": "@kevinmarrec/better-auth-bun-redis",
   "type": "module",
   "version": "0.1.1",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "description": "Better Auth secondary storage backed by Bun's built-in Redis client.",
   "author": "Kevin Marrec <kevin@marrec.io>",
   "license": "MIT",
@@ -42,16 +42,16 @@
     "@better-auth/core": ">=1.6.0"
   },
   "devDependencies": {
-    "@better-auth/core": "^1.7.30",
+    "@better-auth/core": "^1.7.31",
     "@kevinmarrec/eslint-config": "^1.30.0",
     "@kevinmarrec/tsconfig": "^1.30.0",
-    "@types/bun": "^1.4.5",
-    "better-auth": "^1.7.30",
+    "@types/bun": "^1.5.0",
+    "better-auth": "^1.7.31",
     "bumpp": "^12.3.0",
     "eslint": "^10.17.0",
-    "knip": "^6.55.0",
+    "knip": "^6.56.2",
     "taze": "^21.3.0",
-    "tsdown": "^0.23.10",
+    "tsdown": "^0.23.11",
     "typescript": "^6.0.3"
   }
 }
