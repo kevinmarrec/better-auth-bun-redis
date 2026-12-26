@@ -42,16 +42,16 @@
     "@better-auth/core": ">=1.6.0"
   },
   "devDependencies": {
-    "@better-auth/core": "^1.7.31",
-    "@kevinmarrec/eslint-config": "^1.30.0",
-    "@kevinmarrec/tsconfig": "^1.30.0",
+    "@better-auth/core": "^1.7.32",
+    "@kevinmarrec/eslint-config": "^1.33.0",
+    "@kevinmarrec/tsconfig": "^1.33.0",
     "@types/bun": "^1.5.0",
-    "better-auth": "^1.7.31",
+    "better-auth": "^1.7.32",
     "bumpp": "^12.3.0",
     "eslint": "^10.17.0",
-    "knip": "^6.56.2",
-    "taze": "^21.3.0",
-    "tsdown": "^0.23.11",
+    "knip": "^6.58.0",
+    "taze": "^21.4.0",
+    "tsdown": "^0.23.12",
     "typescript": "^6.0.3"
   }
 }
